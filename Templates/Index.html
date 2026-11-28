@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PathPilot | Smart Career Guide</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <header class="header">
+        <h1>PathPilot</h1>
+        <p>Discover the career path that's right for you.</p>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h2>Find Your Future Career</h2>
+            <p>Tell us about yourself and discover careers that match your interests.</p>
+        </section>
+
+        <form id="careerForm">
+
+            <section class="quiz-section">
+                <h3>Favourite Subjects</h3>
+
+                <label><input type="checkbox" name="subjects" value="accounts"> Accountancy</label>
+                <label><input type="checkbox" name="subjects" value="business"> Business Studies</label>
+                <label><input type="checkbox" name="subjects" value="economics"> Economics</label>
+                <label><input type="checkbox" name="subjects" value="math"> Mathematics</label>
+                <label><input type="checkbox" name="subjects" value="english"> English</label>
+                <label><input type="checkbox" name="subjects" value="art"> Art & Design</label>
+                <label><input type="checkbox" name="subjects" value="technology"> Technology</label>
+            </section>
+
+            <section class="quiz-section">
+                <h3>Your Interests</h3>
+
+                <label><input type="checkbox" name="interests" value="money"> Finance & Money</label>
+                <label><input type="checkbox" name="interests" value="business"> Business</label>
+                <label><input type="checkbox" name="interests" value="detail"> Details & Accuracy</label>
+                <label><input type="checkbox" name="interests" value="creativity"> Creativity</label>
+                <label><input type="checkbox" name="interests" value="people"> Working with People</label>
+                <label><input type="checkbox" name="interests" value="leadership"> Leadership</label>
+                <label><input type="checkbox" name="interests" value="international"> International Careers</label>
+                <label><input type="checkbox" name="interests" value="technology"> Technology</label>
+                <label><input type="checkbox" name="interests" value="design"> Design</label>
+                <label><input type="checkbox" name="interests" value="problem solving"> Problem Solving</label>
+                <label><input type="checkbox" name="interests" value="research"> Research</label>
+            </section>
+
+            <section class="quiz-section">
+                <h3>Your Strengths</h3>
+
+                <label><input type="checkbox" name="skills" value="analytical"> Analytical Thinking</label>
+                <label><input type="checkbox" name="skills" value="detail"> Attention to Detail</label>
+                <label><input type="checkbox" name="skills" value="problem solving"> Problem Solving</label>
+                <label><input type="checkbox" name="skills" value="communication"> Communication</label>
+                <label><input type="checkbox" name="skills" value="creative"> Creativity</label>
+                <label><input type="checkbox" name="skills" value="leadership"> Leadership</label>
+                <label><input type="checkbox" name="skills" value="organization"> Organization</label>
+                <label><input type="checkbox" name="skills" value="research"> Research</label>
+            </section>
+
+            <button type="submit" id="submitBtn">Find My Careers</button>
+        </form>
+
+        <section id="results" class="results-section">
+        </section>
+    </main>
+
+    <footer>
+        <p>PathPilot &mdash; Explore today. Build tomorrow.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+                         </html>
