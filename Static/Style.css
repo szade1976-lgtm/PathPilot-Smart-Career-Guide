@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b0f14;
+    color: #e8edf5;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.header {
+    text-align: center;
+    padding: 45px 20px;
+    background: #101820;
+    border-bottom: 1px solid #263445;
+}
+
+.header h1 {
+    font-size: 42px;
+    color: #63e6be;
+    letter-spacing: 1px;
+}
+
+.header p {
+    color: #a9b5c5;
+    margin-top: 8px;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    padding: 25px 18px;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.hero h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #a9b5c5;
+}
+
+.quiz-section {
+    background: #151c25;
+    border: 1px solid #273443;
+    padding: 22px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+}
+
+.quiz-section h3 {
+    color: #63e6be;
+    margin-bottom: 16px;
+    font-size: 21px;
+}
+
+.quiz-section label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px;
+    margin-bottom: 8px;
+    background: #1b2531;
+    border: 1px solid #2a3747;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.quiz-section label:hover {
+    border-color: #63e6be;
+    background: #202e3c;
+}
+
+input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    accent-color: #63e6be;
+}
+
+button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background: #63e6be;
+    color: #08110e;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #45cfa5;
+    transform: translateY(-1px);
+}
+
+.results-section {
+    margin-top: 30px;
+}
+
+.results-section h2 {
+    margin-bottom: 20px;
+}
+
+.career-card {
+    background: #151c25;
+    border: 1px solid #273443;
+    padding: 22px;
+    border-radius: 14px;
+    margin-bottom: 16px;
+}
+
+.career-card h3 {
+    color: #63e6be;
+    margin-bottom: 6px;
+}
+
+.career-card p {
+    color: #b8c3d1;
+    margin: 8px 0;
+}
+
+.match-score {
+    display: inline-block;
+    padding: 5px 12px;
+    background: #183b34;
+    color: #63e6be;
+    border-radius: 20px;
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #7e8b9b;
+    border-top: 1px solid #273443;
+    margin-top: 30px;
+}
+
+@media (min-width: 700px) {
+    .quiz-section label {
+        display: inline-flex;
+        width: 48%;
+    }
+}
+
+@media (max-width: 480px) {
+    .header h1 {
+        font-size: 34px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    .quiz-section {
+        padding: 16px;
+    }
+}
